@@ -1,0 +1,413 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #fff;
+    color: #333;
+    overflow-x: hidden;
+}
+.navbar {
+    padding: 1rem 0;
+    background-color: #fff;
+}
+.navbar-brand {
+    font-family: 'Roboto Mono', monospace;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #000;
+}
+.navbar-brand img {
+    height: 30px;
+    margin-right: 10px;
+}
+.nav-link {
+    color: #333 !important;
+    font-weight: 600;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+.nav-link:hover {
+    color: #000 !important;
+}
+.btn-outline-dark {
+    border-color: #000;
+    color: #000;
+    transition: all 0.3s ease;
+}
+.btn-outline-dark:hover {
+    background-color: #000;
+    color: #fff;
+}
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 80px); /* Adjust based on navbar height */
+    text-align: center;
+    padding: 50px 0;
+    position: relative;
+}
+.hero-content {
+    max-width: 900px;
+    margin: auto;
+}
+.hero-subtitle {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 10px;
+}
+.hero-title {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 30px;
+    color: #000;
+    animation: fadeInTop 1s ease-out forwards;
+    opacity: 0;
+}
+.hero-description {
+    font-size: 1.25rem;
+    color: #555;
+    margin-bottom: 40px;
+    line-height: 1.6;
+    animation: fadeInBottom 1s ease-out forwards;
+    opacity: 0;
+    animation-delay: 0.3s;
+}
+.hero-buttons .btn {
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 5px;
+    margin: 0 10px;
+}
+.hero-buttons .btn-dark {
+    background-color: #000;
+    border-color: #000;
+    color: #fff;
+    transition: background-color 0.3s ease;
+    animation: fadeIn 1s ease-out forwards;
+    opacity: 0;
+    animation-delay: 0.6s;
+}
+.hero-buttons .btn-dark:hover {
+    background-color: #333;
+    border-color: #333;
+}
+.hero-buttons .btn-outline-secondary {
+    border-color: #ccc;
+    color: #555;
+    transition: all 0.3s ease;
+    animation: fadeIn 1s ease-out forwards;
+    opacity: 0;
+    animation-delay: 0.8s;
+}
+.hero-buttons .btn-outline-secondary:hover {
+    background-color: #eee;
+    color: #333;
+}
+
+/* Right-side black bar (decorative) */
+.right-bar {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 80px; /* Adjust width as needed */
+    height: 100%;
+    background-color: #000;
+    z-index: 0; /* Ensure it's behind content */
+}
+
+/* Animations */
+@keyframes fadeInTop {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInBottom {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .hero-title {
+        font-size: 3rem;
+    }
+    .hero-description {
+        font-size: 1.1rem;
+    }
+    .navbar-expand-lg .navbar-nav .nav-link {
+        margin: 0 10px;
+    }
+    .right-bar {
+        width: 50px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    .hero-description {
+        font-size: 1rem;
+    }
+    .hero-buttons .btn {
+        padding: 12px 20px;
+        font-size: 1rem;
+        margin: 5px;
+    }
+    .navbar-brand {
+        font-size: 1.3rem;
+    }
+    .navbar-collapse {
+        background-color: #fff;
+        padding: 15px;
+        border-top: 1px solid #eee;
+    }
+    .navbar-expand-lg .navbar-nav .nav-link {
+        margin: 5px 0;
+    }
+    .right-bar {
+        width: 30px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    .hero-description {
+        font-size: 0.9rem;
+    }
+    .hero-buttons .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .right-bar {
+        display: none; /* Hide on very small screens if it obstructs content */
+    }
+}
+
+/* Custom Colors */
+.text-primary-light {
+    color: #a0a0a0; /* Adjust as per image's light blue/grey */
+}
+
+.btn-outline-pink {
+    border-color: #f7cac9; /* Light pink border from image */
+    color: #f7cac9;
+    background-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-pink:hover {
+    background-color: #f7cac9;
+    color: #fff;
+}
+
+/* Image 1 & 2 styles */
+.contact-img, .team-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Make images slightly smaller than full width to match visual */
+@media (min-width: 992px) {
+    .contact-img, .team-img {
+        max-width: 90%;
+    }
+}
+
+
+/* Image 3 styles - About Us section */
+.avatar-small {
+    width: 40px !important;
+    height: 40px !important;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+/* Image 4 styles - Discover the Difference section */
+.bg-light-blue {
+    background-color: #f8faff; /* Light blue background as seen in image */
+}
+
+.avatar-large {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 3px solid #fff; /* White border around images */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.team-member {
+    padding: 20px;
+    /* background-color: #fff; Removed to match the section background */
+    border-radius: 10px;
+    /* box-shadow: 0 5px 15px rgba(0,0,0,0.05); Removed to match the section background */
+}
+
+/* General typography adjustments */
+.display-5 {
+    font-family: 'Roboto Mono', monospace;
+}
+
+/* Responsive adjustments for new sections */
+@media (max-width: 768px) {
+    .display-5 {
+        font-size: 2.5rem;
+    }
+    .lead {
+        font-size: 1rem;
+    }
+    .contact-img, .team-img {
+        max-width: 100%;
+    }
+    .team-member {
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 576px) {
+    .display-5 {
+        font-size: 2rem;
+    }
+    .hero-buttons .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+```http://googleusercontent.com/image_generation_content/0
+
+/* FAQ Section (Image 3) */
+.faq-img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact Us Cards (Image 2) */
+.faq-card .card-img-top {
+    height: 180px; /* Fixed height for image consistency */
+    object-fit: cover;
+    border-top-left-radius: calc(0.25rem - 1px);
+    border-top-right-radius: calc(0.25rem - 1px);
+}
+
+.faq-card .card-body {
+    padding: 1.5rem;
+}
+
+.faq-card .card-title {
+    font-size: 1.25rem;
+    font-family: 'Roboto Mono', monospace;
+    color: #000;
+}
+
+.faq-card ul {
+    margin-top: 1rem;
+}
+
+.faq-card ul li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-card ul li:last-child {
+    border-bottom: none;
+}
+
+/* Footer Section (Image 1) */
+footer {
+    background-color: #f8faff; /* Light blue background for footer */
+    color: #333;
+}
+
+.footer-logo {
+    height: 40px; /* Adjust logo size as needed */
+    width: 40px;
+}
+
+footer h5 {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 1.1rem;
+    color: #000;
+}
+
+footer ul {
+    padding-left: 0;
+}
+
+footer ul li {
+    margin-bottom: 8px;
+}
+
+footer ul li a {
+    color: #666 !important;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+footer ul li a:hover {
+    color: #000 !important;
+}
+
+/* Responsive Adjustments for new sections */
+@media (max-width: 992px) {
+    .faq-img {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .faq-card {
+        margin-bottom: 1.5rem;
+    }
+    .footer-logo {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    footer .col-lg-3.col-md-6.text-center.text-md-start {
+        text-align: center !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .faq-img {
+        max-width: 100%;
+    }
+    .display-5 {
+        font-size: 2rem;
+    }
+    .lead {
+        font-size: 0.95rem;
+    }
+}
+```http://googleusercontent.com/image_generation_content/1
